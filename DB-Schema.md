@@ -19,6 +19,7 @@
 | `userId` | integer | not null |
 | `description` | text | not null |
 | `imgLink` | varchar | allow null |
+| `category` | varchar | not null |
 
 * Sequelize `belongsTo` `Users` association
 * Sequelize `hasMany` `Reviews` association
