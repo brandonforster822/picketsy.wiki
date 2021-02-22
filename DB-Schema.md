@@ -10,7 +10,7 @@
 * Sequelize `hasMany` `Reviews` association
 * Sequelize `hasMany` `Listings` association
 
-#`LISTINGS`
+# `LISTINGS`
 
 | Column Name | Data Type | Details     |
 | :---:        |    :----:   |          :---: |
@@ -23,7 +23,7 @@
 * Sequelize `belongsTo` `Users` association
 * Sequelize `hasMany` `Reviews` association
 
-#`REVIEWS`
+# `REVIEWS`
 | Column Name | Data Type | Details     |
 | :---:        |    :----:   |          :---: |
 | `id` | integer | Pk, not null |
